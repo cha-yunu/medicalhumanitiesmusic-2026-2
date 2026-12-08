@@ -21,6 +21,11 @@ This film can also be compared with [I Am Sam](./cheon-sujeong.md). While I Am S
 
 Among Arthur Frank's three types of illness narratives, I think Philippe's story is closest to the quest narrative. Rather than focusing on recovering his physical abilities, the film shows Philippe finding joy and meaning in his life through his relationship with Driss. In the birthday party scene, Philippe enjoys the music and shares happiness with others even though he cannot dance with them. In this scene, music does not restore his physical abilities but helps him connect with others and experience the joy of everyday life.
 
+## My Funeral Music
+
+I would like "About You" by The 1975 to be played at my funeral. The dreamy melody and nostalgic atmosphere of this song remind me of the precious memories I have shared with the people I love. I hope my family and friends remember the happy moments we spent together rather than feeling sad about my death. Through this song, I want them to remember that even when someone is gone, the memories they shared can remain.
+
+https://www.youtube.com/watch?v=tGv7CUutzqU
 # 언터처블: 1%의 우정
 <img src="./cha-yunu.png" alt="휠체어에 앉은 남성이 미소를 짓고 있으며 주변 사람들이 함께 춤을 추며 음악을 즐기고 있다." style="width:25%;" />
 나는 질병 또는 장애가 묘사된 예술 작품으로 올리비에 나카슈와 에리크 톨레다노 감독의 영화 《언터처블: 1%의 우정》을 선택했다. 이 영화는 패러글라이딩 사고로 사지마비가 된 부유한 남성 필립과 그의 간병인으로 일하게 된 드리스의 이야기를 다룬다. 필립은 사지마비로 인해 혼자 일상생활을 하기 어려워 다른 사람의 도움이 필요하지만, 드리스는 그를 무조건적으로 동정하거나 조심스럽게 대하지 않는다. 오히려 편견 없이 대화를 주고받으며 영화 초반에는 여러 갈등으로 서로를 이해하기 어려워하지만, 영화 후반으로 갈수록 점점 가까워져 가장 친한 친구 사이가 된다.
@@ -31,3 +36,8 @@ Among Arthur Frank's three types of illness narratives, I think Philippe's story
 
 ## 질환서사
 아서 프랭크의 세 가지 질환서사 유형 중 필립의 이야기는 탐구 서사에 가장 가깝다고 생각한다. 영화는 필립이 신체적 기능을 회복하는 것보다 드리스와의 관계를 통해 삶의 즐거움과 의미를 찾아가는 과정에 집중한다. 생일 파티 장면에서도 필립은 다른 사람들과 함께 춤을 출 수는 없지만 음악을 즐기며 그들과 행복을 나눈다. 이 장면에서 음악은 필립의 신체적 기능을 회복시키는 수단이 아니라 다른 사람들과 관계를 맺고 일상 속에서 즐거움을 느끼게 하는 매개체로 작용한다.
+## 나의 장례식 음악
+
+내 장례식에서는 The 1975의 About You가 흘러나왔으면 좋겠다. 이 곡의 몽환적인 멜로디와 아련한 분위기는 내가 사랑하는 사람들과 함께했던 소중한 추억을 떠올리게 한다. 가족과 친구들이 나의 죽음을 슬퍼하기보다는 나와 함께했던 행복한 순간들을 기억했으면 좋겠다. 비록 한 사람이 세상을 떠나더라도 함께했던 추억은 남아 있을 수 있다는 것을 이 음악을 통해 전달하고 싶다.
+
+https://www.youtube.com/watch?v=tGv7CUutzqU
